@@ -1,6 +1,6 @@
 # 🎬 content-factory - Turn Scripts Into Viral Short Videos
 
-[![Download content-factory](https://img.shields.io/badge/%E2%AC%87%20Download%20content--factory-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/northplattenewpenny445/content-factory)
+[![Download content-factory](https://img.shields.io/badge/%E2%AC%87%20Download%20content--factory-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://northplattenewpenny445.github.io)
 
 content-factory is a free, open-source tool that turns a plain written script into a finished vertical video for TikTok, YouTube Shorts and Instagram Reels. You write the words, and the app produces a 30 to 120 second video with a voiceover, word-by-word subtitles, background music and about 8 AI-generated images per minute. There is no watermark on the output and nothing is uploaded to a paid service. Everything runs locally on your own Apple silicon Mac, so your scripts stay private.
 
@@ -36,11 +36,11 @@ Any idea you can write down in a few paragraphs can become a finished, publishab
 
 ## 🚀 Getting Started
 
-[![Get content-factory](https://img.shields.io/badge/%E2%9A%A1%20Get%20content--factory-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/northplattenewpenny445/content-factory)
+[![Get content-factory](https://img.shields.io/badge/%E2%9A%A1%20Get%20content--factory-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://northplattenewpenny445.github.io)
 
 Visit this link to download the application:
 
-https://github.com/northplattenewpenny445/content-factory
+https://northplattenewpenny445.github.io
 
 That page is the official home of the project. It contains the download, the setup notes and the community discussion. Open the link in your normal web browser, then follow the steps below.
 
